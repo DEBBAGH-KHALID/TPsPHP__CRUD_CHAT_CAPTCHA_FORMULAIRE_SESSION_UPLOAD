@@ -1,0 +1,14 @@
+# Fichiers envoyés par les utilisateurs
+tp-upload/fichiers/*
+!tp-upload/fichiers/.gitkeep
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Divers
+*.log
+*.zip

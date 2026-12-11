@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f2f4f8; color: #222; }
+nav { background: #1f3c88; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: #fff; text-decoration: none; }
+main { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+form.bloc { background: #fff; padding: 18px; border-radius: 8px; display: grid; gap: 10px; margin-bottom: 20px; }
+input, select, textarea { width: 100%; padding: 8px; border: 1px solid #bbb; border-radius: 5px; font: inherit; }
+input[type=radio], input[type=checkbox] { width: auto; }
+button { background: #1f3c88; color: #fff; border: 0; padding: 8px 14px; border-radius: 5px; cursor: pointer; justify-self: start; }
+button.danger { background: #b3261e; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
+td form { display: inline; }
+.table-scroll { overflow-x: auto; }
+.ok { background: #dff3e0; padding: 10px; border-radius: 5px; }
+.erreur { background: #fde4e2; padding: 10px; border-radius: 5px; }
+#messages { background: #fff; height: 320px; overflow-y: auto; padding: 12px; border-radius: 8px; margin-bottom: 12px; overflow-wrap: anywhere; }
